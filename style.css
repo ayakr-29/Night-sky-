@@ -1,0 +1,78 @@
+body{
+   margin: 0;
+   overflow: hidden;
+   background: radioal-gradient(circle at top, #0b0f2a, #000);
+   font-family: Arial,sans-serif;
+}
+
+#intro {
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   background: rgba(0,0,0,0.8);
+   color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   z-index: 10;
+}
+
+#intro button{
+   margin-top: 20px;
+   padding: 10px 20px;
+   border: none;
+   background: white;
+   color: black;
+   cursor: pointer;
+}
+
+/*النجوم*/
+.star{
+   position: absolute;
+   width: 4px;
+   height: 4px;
+   background: white;
+   border-radius: 50%;
+   box-shadow:0 0 10px white;
+   animation: twinkle 2s infinite
+alternate;
+   cursor: poiter;
+   border: none;
+   background: white;
+   color: black;
+   cursor: pointer;
+   border-radius: 10px;
+}
+
+/*النجوم*/
+.star{
+   position: absolute;
+   width: 4px;
+   height: 4px;
+   backround: white;
+   border-radius: 50%;
+   box-shadow: 0 0 10px white;
+   animation:twinkle 2s infinite alternate;
+   cursor: pointer;
+}
+
+@keyframes twinkle {
+   from { opacity: 0,3; transform:scale(1);}
+   to { opacity: 1; trabsform:
+scale(1.8);}
+}
+
+/* صندوق الرسالة */
+#messageBox {
+   position: absolute;
+   bottom: 20px;
+   left: 50%;
+   transform: translatex(-50%);
+   color: white;
+   background: rgba(0, 0, 0, 0,6);
+   padding: 10px 20px;
+   border-radius: 10px;
+   display: none;
+   text-align: center;
+}
